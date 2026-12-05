@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,6 +14,7 @@
         <img id="icon" src="icon.jpg" alt="logo da loja Ateliê do BTS">
         <h1>Ateliê do BTS</h1>
         <P>Camiseta, army bomb, photocard, chaveiros BTS</P>
+        <p class="carrinho">🛒 Carrinho:<span id="contador-carrinho"> 0</span> iten</span></p>
     </header>
 
     <main class="container">
@@ -23,41 +25,48 @@
                 <img src="camiseta do jungkook.jpg" alt="descrição">
 
                 <div class="card-info">
-                     <span class="exclusividade">Camiseta Exclusiva</span>
-                     <h3>Camiseta Jungkook</h3>
-                     <p class="preco">26,90 cada</p>
-                     <a href="#" class="botao">Comprar item</a>
+                    <span class="exclusividade">Camiseta Exclusiva</span>
+                    <h3>Camiseta Jungkook</h3>
+                    <p class="preco">26,90 cada</p>
+                    <a href="produto.html?id=0" class="botao botao-secundario">Ver Detalhes</a>
+                    <button class="botao" onclick="adicionarAoCarrinho('Camiseta Jungkook')">Adicionar ao Carrinho</button>
                 </div>
             </article>
             <article class="card">
                 <img src="army bomb.jpg" alt="descrição">
 
                 <div class="card-info">
-                     <span class="exclusividade">Army Bomb Exclusiva</span>
-                     <h3>Army Bomb</h3>
-                     <p class="preco">799,00 cada</p>
-                     <a href="#" class="botao">Comprar item</a>
+                    <span class="exclusividade">Army Bomb Exclusiva</span>
+                    <h3>Army Bomb</h3>
+                    <p class="preco">799,00 cada</p>
+                    <a href="produto.html?id=1" class="botao botao-secundario">Ver Detalhes</a>
+                     <button class="botao" onclick="adicionarAoCarrinho('Army Bomb')">Adicionar ao Carrinho</button>
                 </div>
             </article>
             <article class="card">
                 <img src="photocard.jpg" alt="descrição">
 
                 <div class="card-info">
-                     <span class="exclusividade">Photocard Exclusivo</span>
-                     <h3>Photocard</h3>
-                     <p class="preco">32,90 cada</p>
-                     <a href="#" class="botao">Comprar item</a>
+                    <span class="exclusividade">Photocard Exclusivo</span>
+                    <h3>Photocard</h3>
+                    <p class="preco">32,90 cada</p>
+                    <a href="produto.html?id=2" class="botao botao-secundario">Ver Detalhes</a>
+                     <button class="botao" onclick="adicionarAoCarrinho('Photocard')">Adicionar ao Carrinho</button>
+                    
                 </div>
             </article>
             <article class="card">
                 <img src="chaveiros BTS.jpg" alt="descrição">
 
                 <div class="card-info">
-                     <span class="exclusividade">Chaveiros BTS Exclusivos</span>
-                     <h3>Chaveiros</h3>
-                     <p class="preco">13,50 cada</p>
-                     <a href="#" class="botao">Comprar item</a>
+                    <span class="exclusividade">Chaveiros BTS Exclusivos</span>
+                    <h3>Chaveiros</h3>
+                    <p class="preco">13,50 cada</p>
+                    <a href="produto.html?id=3" class="botao botao-secundario">Ver Detalhes</a>
+                     <button class="botao" onclick="adicionarAoCarrinho('Chaveiros')">Adicionar ao Carrinho</button>
+                    
                 </div>
             </article>
 </body>
+
 </html>
