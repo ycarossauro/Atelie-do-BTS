@@ -29,42 +29,27 @@ const produtos = [
     }
 ];
 
-let atual = Number(new URLSearchParams(localStorage.search).get("id")) || 0;
+let atual = Number(new URLSearchParams(window.location.search).get("id")) || 0;
 
 function mostrarProduto() {
     const produto = produtos[atual];
     document.getElementById("produto-nome").textContent = produto.nome;
     document.getElementById("produto-preco").textContent = produto.preco;
     document.getElementById("produto-exclusividade").textContent = produto.exclusividade;
-    document.getElementById("produto-imagem").textContent = produto.imagem;
-    document.getElementById("produto-descricao").textContent = produto.descricao;
+    document.getElementById("produto-imagem").src = produto.imagem;
+    document.getElementById("descricao").textContent = produto.descricao;
 }
 
 function trocarProduto(passo) {
     atual = atual + passo;
     if (atual < 0) {
         atual = produtos.length - 1;
-        if (atual >= produtos.length) {
-            atual = 0
-        }
+    }
+    if (atual >= produtos.length) {
+        atual = 0;
     }
 
     mostrarProduto(); 
-}
-
-function mostrarAba(idDaAba, botaoClicado) {
-    const conteudos = document.querySelectorAll(".conteudo-aba");
-    conteudos.forEach(function (conteudo) {
-        conteudo.classList.add("escondido");
-    });
-
-    const botoes = document.querySelectorAll(".aba");
-    botoes.forEach(function (botao) {
-        botao.classList.remove("ativa");
-    });
-
-    document.getElementById(idDaAba).classList.remove("escondido");
-    botaoClicado.classList.add("ativa");
 }
 
 function mostrarAba(idDaAba, botaoClicado) {
